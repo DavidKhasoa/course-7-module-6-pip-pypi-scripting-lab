@@ -21,5 +21,5 @@ def generate_log(data):
             file.write(f"{entry}\n")
 
     # STEP 4: Print a confirmation message with the filename
-    print(f"log written to {filename}")
+    print(f"Log written to {filename}")
     return filename
